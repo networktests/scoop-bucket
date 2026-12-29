@@ -1,19 +1,19 @@
 {
-    "version": "1.1.3",
+    "version": "1.1.4",
     "description": "Continuous network monitoring with plain-English verdicts (Wi-Fi vs router vs ISP vs machine)",
     "homepage": "https://networktests.com/monitor",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/networktests/networktests/releases/download/v1.1.3/NetworkTests-Monitor-setup-1.1.3.msi",
-            "hash": "937256042ec8ed57a32bad9cc62511978f2fcac91317883290fd11d87909f714"
+            "url": "https://github.com/networktests/networktests/releases/download/v1.1.4/NetworkTests-Monitor-setup-1.1.4.msi",
+            "hash": "c24a7c155cd5f200b5aa562e4697e08baf1631bfe67f791a8eeadc328f7be912"
         }
     },
     "installer": {
-        "script": "msiexec /i \"$dir\\NetworkTests-Monitor-setup-1.1.3.msi\" /qn /norestart"
+        "script": "msiexec /i \"$dir\\NetworkTests-Monitor-setup-1.1.4.msi\" /qn /norestart"
     },
     "uninstaller": {
-        "script": "msiexec /x \"{3AD48DE1-7C80-412C-A2A2-ED424E426B3E}\r\" /qn /norestart"
+        "script": "msiexec /x \"{111B526F-145D-4AE1-9F77-76AC466DB21D}\r\" /qn /norestart"
     },
     "checkver": {
         "github": "https://github.com/networktests/networktests"
